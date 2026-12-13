@@ -1,0 +1,19 @@
+{
+  "name": "ssh-vault",
+  "version": "0.1.0",
+  "description": "Keep SSH private keys in 1Claw and pipe them straight into ssh-add, never to disk",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22.18" },
+  "bin": { "ssh-vault": "src/cli.ts" },
+  "scripts": {
+    "cli": "node --env-file-if-exists=.env src/cli.ts",
+    "setup": "node --env-file=.env scripts/setup.ts",
+    "build": "tsc --noEmit",
+    "test": "node --test test/*.test.ts",
+    "smoke": "ONECLAW_SMOKE=1 node --env-file-if-exists=.env --test test/smoke.test.ts"
+  },
+  "dependencies": { "@1claw/sdk": "^0.63.7" },
+  "devDependencies": { "@types/node": "^22.0.0", "typescript": "^5.6.0" }
+}

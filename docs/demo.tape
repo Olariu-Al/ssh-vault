@@ -10,7 +10,7 @@ Set TypingSpeed 25ms
 Set Theme "Catppuccin Mocha"
 
 Hide
-Type "export PS1='> ' && cd /home/ola/claude-projects/1claw-contest/Alex/ssh-vault && set -a && . ./.env && set +a" Enter
+Type "export PS1='> ' && cd /home/ola/claude-projects/1claw-contest/Alex/current/ssh-vault && set -a && . ./.env && set +a" Enter
 Type `ssh-vault() { node src/cli.ts "$@"; }` Enter
 Type "eval $(ssh-agent -s) >/dev/null && T=$(mktemp -d) && ssh-keygen -q -t ed25519 -N '' -C demo@ssh-vault -f $T/id_demo" Enter
 Type "clear" Enter
